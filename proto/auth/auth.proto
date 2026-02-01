@@ -2,7 +2,7 @@ syntax = "proto3";
 
 package auth;
 
-option go_package = "github.com/virsi/auth-service/protos/gen/go/auth;authv1";
+option go_package = "github.com/virsi/auth-service-protos/gen/go/auth;authv1";
 
 service Auth {
     rpc RegisterUser(RegisterUserRequest) returns (RegisterUserResponse);
